@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fafafa;
+}
+
+header, footer {
+  text-align: center;
+  padding: 20px;
+}
+
+header {
+  background-color: #ffb84d;
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+}
+
+main {
+  padding: 20px;
+}
+
+.cat-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.cat-card {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  width: 200px;
+  text-align: center;
+}
+
+.cat-card img {
+  width: 100%;
+  border-radius: 10px;
+}
